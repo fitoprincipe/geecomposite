@@ -23,7 +23,7 @@ Make a [*Best Available Pixel (BAP)*](https://github.com/fitoprincipe/geebap) co
         > jupyter nbextension enable --py --sys-prefix ipyleaflet
     - open a notebook
         > jupyter notebook
-    - open [this]() file
+    - open [this](https://github.com/fitoprincipe/gee-composite/blob/master/bap.ipynb) file
 
 - Linux    
     - Open a terminal
@@ -36,7 +36,7 @@ Make a [*Best Available Pixel (BAP)*](https://github.com/fitoprincipe/geebap) co
         > jupyter nbextension enable --py --sys-prefix ipyleaflet
     - open a notebook
         > jupyter notebook
-    - open [this]() file
+    - open [this](https://github.com/fitoprincipe/gee-composite/blob/master/bap.ipynb) file
     
 ### Usage
 
